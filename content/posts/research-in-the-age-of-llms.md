@@ -47,3 +47,6 @@ But you could have real impact.
 
 No need to sit on the sidelines, I guess any of us could spin up some agents and get to...
 
+I'm probably being too optimist, too naive.
+
+I also suspect those down in it are being too pessimistic.
