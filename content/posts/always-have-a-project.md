@@ -7,6 +7,8 @@ I need to have a project, always.
 
 It keeps me thinking and excited (about something), and staves off boredom.
 
+More than that, I am most happy when I'm enthusiastic about creating something. And the work is always better when it's public, when people will see it (theoretical), when it _could_ help/serve others.
+
 It is also a tenant in my "Stay Lean" book:
 
 * [Always Have a Project](https://jasonbrownlee.me/StayLean/docs/build_your_routine/always_have_a_project/)
