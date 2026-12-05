@@ -7,7 +7,7 @@ My resistance doesn't feel like resistance. It feels like inspiration.
 
 Steven Pressfield talks about "[Resistance](https://en.wikipedia.org/wiki/Resistance_(creativity))", the force that stops you from doing your work.
 
-When I'm working on an independent project, my resistance comes in the form of ideas for new and better projects.
+When I'm working on an independent project, my resistance comes in the form of ideas for better projects.
 
 It's a continuous flow of ideas for new projects.
 
