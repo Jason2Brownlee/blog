@@ -51,7 +51,7 @@ By Sarah Guo, an investor, in [this tweet](https://x.com/saranormous/status/2127
 
 Agreed, but discriminating between them feels not that hard, right? Get empirical and find out fast, if in doubt.
 
-But, back to the "enormous returns" quote.
+But, back to the "_enormous returns_" quote.
 
 I think it's true. As we've seen with Levent in math. His name is tied to the solutions of some of the hardest problems in math from the 20th century. And will be forever.
 
