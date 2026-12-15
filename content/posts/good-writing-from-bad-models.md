@@ -1,5 +1,5 @@
 ---
-date: '2026-12-16T10:00:00+11:00'
+date: '2026-12-16T08:48:14+11:00'
 title: 'Good Writing From Bad Models'
 ---
 
