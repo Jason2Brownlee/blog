@@ -5,7 +5,7 @@ title: 'How The Frogbot Works'
 
 Another new Quake monograph.
 
-This one is focused on a careful reading of the Frogbot Quake bot code and explaning how it works:
+This one is focused on a careful reading of the Frogbot Quake bot code and explaining how it works:
 
 * [How The Frogbot Works](https://jasonbrownlee.me/HowTheFrogbotWorks/)
 
