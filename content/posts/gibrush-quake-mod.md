@@ -11,6 +11,8 @@ Imagine, you have unlimited rockets. They're overpowered. And you're speed runni
 
 Welcome to **[Gib Rush](https://github.com/Jason2Brownlee/GibRush)**!
 
+> A single-player Quake mod with hordes of monsters, unlimited rockets, instant resurrection and ridiculous amounts of gibs.
+
 Here's the teaser:
 
 {{< youtube QXrVNTRIQmY >}}
