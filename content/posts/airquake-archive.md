@@ -15,7 +15,7 @@ The record of early releases is patchy, because they were hosted on Iikka's pers
 
 Nevertheless, I'm surprised that any of the early test releases survived at all.
 
-Here's the reconstructed release history I was able tp piece together:
+Here's the reconstructed release history I was able to piece together:
 
 * [AirQuake Reconstructed History](https://github.com/Jason2Brownlee/AirQuakeArchive/blob/main/research/history.md)
 
